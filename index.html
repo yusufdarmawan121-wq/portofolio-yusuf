@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Yusuf Darmawan</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #10243e;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #10243e, #2563a6);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #10243e;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .judul {
+            text-align: center;
+            color: #10243e;
+            margin-bottom: 30px;
+        }
+
+        .about {
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .data {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 25px;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .data p {
+            margin: 12px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns:
+            repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .card h3 {
+            color: #2563a6;
+            margin-bottom: 12px;
+        }
+
+        .kontak {
+            text-align: center;
+            line-height: 2;
+        }
+
+        footer {
+            background: #10243e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>MyPortfolio</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Tentang</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#skill">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <img src="foto.jpg" alt="Foto dadam">
+
+    <h1>Yusuf Darmawan</h1>
+
+    <p>Mahasiswa Teknik Informatika</p>
+
+    <a href="#about" class="btn">Tentang Saya</a>
+
+</section>
+
+<section id="about">
+
+    <h2 class="judul">Tentang Saya</h2>
+
+    <div class="about">
+
+        <p>
+            Halo! Perkenalkan, nama saya Yusuf Darmawan.
+            Saya merupakan mahasiswa Teknik Informatika
+            Universitas Indraprasta.
+            Saya tertarik mempelajari teknologi informasi,
+            pemrograman, dan pengembangan website.
+        </p>
+
+        <div class="data">
+
+            <h3>Data Pribadi</h3>
+
+            <p><b>Nama:</b> Yusuf Darmawan</p>
+            <p><b>Alamat:</b> Jakarta Selatan</p>
+            <p><b>Kampus:</b> Universitas Indraprasta</p>
+            <p><b>Jurusan:</b> Teknik Informatika</p>
+            <p><b>Hobi:</b> Bermain Game</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="pendidikan">
+
+    <h2 class="judul">Pendidikan</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Perguruan Tinggi</h3>
+            <p>Universitas Indraprasta</p>
+            <p>Teknik Informatika</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skill">
+
+    <h2 class="judul">Keahlian dan Hobi</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Membuat struktur halaman website.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Mendesain tampilan website.</p>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <p>Mempelajari pemrograman Java.</p>
+        </div>
+
+        <div class="card">
+            <h3>Hobi</h3>
+            <p>Bermain Game.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="kontak">
+
+    <h2 class="judul">Kontak Saya</h2>
+
+    <div class="kontak">
+        <p>Email: yusufdarmawan121@gmail.com</p>
+        <p>Instagram: ysfdrmwnn</p>
+        <p>Lokasi: Jakarta, Indonesia</p>
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        Copyright 2026 - Yusuf Darmawan
+    </p>
+
+</footer>
+
+</body>
+</html>
